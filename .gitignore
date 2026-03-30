@@ -1,0 +1,24 @@
+# Dataset images & labels (too large for GitHub)
+PCB_Seg_v2i_yolov8/train/
+PCB_Seg_v2i_yolov8/valid/
+PCB_Seg_v2i_yolov8/train_new/
+PCB_Seg_v2i_yolov8/val_new/
+PCB_Seg_v2i_yolov8/test_new/
+PCB_Seg_v2i_yolov8/*.cache
+
+# Model weights
+runs/pcb_seg_m/
+runs/pcb_seg_m2/weights/
+*.pt
+*.pth
+
+# Ultralytics source (use pip install instead)
+ultralytics/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Misc
+*.zip

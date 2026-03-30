@@ -1,0 +1,13 @@
+path: /ssd3/fan/yolo_demo/PCB_Seg_v2i_yolov8
+train: train_new/images
+val:   val_new/images
+test:  test_new/images
+
+nc: 25
+names: ['BTN', 'C', 'CR', 'CRA', 'D', 'F', 'FB', 'IC', 'J', 'JP', 'L', 'LED', 'M', 'P', 'Q', 'QA', 'R', 'RA', 'RN', 'S', 'SW', 'T', 'TP', 'U', 'V']
+
+roboflow:
+  workspace: m-6binj
+  project: pcb-seg
+  version: 2
+  license: CC BY 4.0
